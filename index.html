@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Credit TranGiaBao 10b2!</title>
+
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #222;
+    cursor: pointer;
+    overflow: hidden;
+    margin: 0;
+  }
+
+  #jumpscare {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: 999;
+  }
+
+  h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+</style>
+</head>
+
+<body onclick="triggerJumpscare()">
+
+<h1>Nhan thuong 100dola😈</h1>
+
+<div id="jumpscare"></div>
+
+<script>
+function triggerJumpscare() {
+
+  // Scary image
+  const scaryImage = "domixi-bopc.gif";
+
+  // Scary sound
+  const scarySound = "soundplay.mp3";
+
+  const jumpscareDiv = document.getElementById("jumpscare");
+
+  // Show image
+  jumpscareDiv.style.backgroundImage = `url('${scaryImage}')`;
+  jumpscareDiv.style.display = "block";
+
+  // Play sound
+  const audio = new Audio(scarySound);
+  audio.volume = 1;
+  audio.play();
+
+  // Hide text
+  document.querySelector("h1").style.display = "none";
+}
+</script>
+
+</body>
+</html>
